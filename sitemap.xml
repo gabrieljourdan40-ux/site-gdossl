@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://gabrieljourdan40-ux.github.io/site-gdossl/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/</loc>
+</url>
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/accueil-3/</loc>
+<lastmod>2026-12-03T17:18:02+01:00</lastmod>
+<image:image>
+<image:loc>https://gabrieljourdan40-ux.github.io/site-gdossl/media/posts/12/luke-paris-RSHVwil-qEc-unsplash.webp</image:loc>
+<image:title><![CDATA[Montagnes dans la brume]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/activites-3/</loc>
+<lastmod>2026-12-03T17:14:27+01:00</lastmod>
+<image:image>
+<image:loc>https://gabrieljourdan40-ux.github.io/site-gdossl/media/posts/13/alessio-soggetti-GYr9A2CPMhY-unsplash.webp</image:loc>
+<image:title><![CDATA[Coureur qui descend un sentier]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/faq-3/</loc>
+<lastmod>2026-12-03T17:16:52+01:00</lastmod>
+<image:image>
+<image:loc>https://gabrieljourdan40-ux.github.io/site-gdossl/media/posts/15/greg-rosenke-8F47XWiUPrQ-unsplash.webp</image:loc>
+<image:title><![CDATA[Deux cyclistes à VTT qui se dirigent vers une montagne]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/infos-pratiques-3/</loc>
+<lastmod>2026-12-03T17:15:56+01:00</lastmod>
+<image:image>
+<image:loc>https://gabrieljourdan40-ux.github.io/site-gdossl/media/posts/14/lucas-canino-MFCzJQoFXzc-unsplash.webp</image:loc>
+<image:title><![CDATA[Coureuse de dos qui court vers une colline]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://gabrieljourdan40-ux.github.io/site-gdossl/qui-sommes-nous-3/</loc>
+<lastmod>2026-12-03T17:17:27+01:00</lastmod>
+<image:image>
+<image:loc>https://gabrieljourdan40-ux.github.io/site-gdossl/media/posts/16/peter-ford-5bsAkPS3Liw-unsplash.webp</image:loc>
+<image:title><![CDATA[Montagnes et forêts]]></image:title>
+</image:image>
+</url>
+</urlset>
